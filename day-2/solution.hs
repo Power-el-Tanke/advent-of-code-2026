@@ -11,6 +11,8 @@ mapColor 'g' = 3
 mapColor 'b' = 4
 mapColor 'v' = 5
 
+
+calcDiff :: Int -> Int -> Int
 calcDiff goal point = let diff = goal - point in if diff > 0 then diff else 6 + diff
 
 solution1:: String -> Int 
