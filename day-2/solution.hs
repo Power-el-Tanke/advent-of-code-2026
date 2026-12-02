@@ -21,6 +21,7 @@ solution1 program = let compiled = map mapColor program
   where
     solution' [] point total = total
     solution' (c:cs) point total = solution' cs c total + calcDiff c point
+
 solution2:: String -> Int
 solution2 program = let parsed = map mapColor program 
                         counts = foldl (\acc x -> M.insertWith (+) x 1 acc) M.empty parsed
